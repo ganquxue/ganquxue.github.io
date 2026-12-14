@@ -1,0 +1,16 @@
+# 竿趣學（敢去學）
+
+> 免費、公益的國小數學學習遊戲（台灣），一到六年級上下學期共 109 個單元，照 108 課綱出題，答錯有一步一步解說。由賦產科技製作，沒有付費、沒有廣告。主張：沒有成績差的小孩，只有需要換的教法。
+
+## 給家長的資料（每篇附出處）
+- [芬蘭的孩子跟不上怎麼辦？他們把「需要幫忙」當成正常的事](https://ganquxue.github.io/finland-support.html): 常聽到「芬蘭沒有成績差的小孩」。更精確的說法是：芬蘭把學習支持分三層，近三成學生曾拿到某種協助。整理芬蘭統計局、歐盟與 Eurydice 的資料，給台灣家長參考。
+- [補習和作業，真的是答案嗎？台灣孩子的時間都去哪了](https://ganquxue.github.io/tutoring-homework.html): 整理台灣補習比例、補習費、兒福聯盟 2023 國高中學習調查，與芬蘭的對照。補習和作業是工具，不該是唯一答案。給家長的三個先問自己的問題。
+- [AI 時代，孩子最需要的不是更多題，是好奇心和「失敗了還想再試」](https://ganquxue.github.io/curiosity-resilience.html): OECD PISA 2022：只有 58% 的 15 歲學生相信能力可以靠努力成長，比 2018 年少 5 個百分點。整理成長型思維、好奇心、數學焦慮的資料，與在家怎麼說、怎麼做。
+
+## 主要頁面
+- [首頁](https://ganquxue.github.io/): 今日一題、玩遊戲入口
+- [換教法](https://ganquxue.github.io/method.html): 五站整理：想法、芬蘭、補習、好奇心與韌性、在家怎麼做
+- [進遊戲](https://ganquxue.github.io/play/): 旋風陀螺陣、陀螺對打、守港口、夜市等，每過一關答一題
+- [各年級練習](https://ganquxue.github.io/practice.html): 每學期單元與範例題附答案
+- [家長說明](https://ganquxue.github.io/parents.html)
+- [隱私說明](https://ganquxue.github.io/privacy.html): 只收暱稱、帳號、答題紀錄；不收真名電話地址照片

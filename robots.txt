@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ganquxue.github.io/sitemap.xml
