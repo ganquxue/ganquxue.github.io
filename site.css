@@ -26,7 +26,7 @@ body.home{height:100dvh;overflow:hidden;display:flex;flex-direction:column}
 .nums{display:flex;gap:8px}
 .nums div{flex:1;background:rgba(0,0,0,.28);border:2px solid var(--line);border-radius:12px;text-align:center;padding:3px 4px 4px}
 .nums b{display:block;font:900 clamp(22px,6vw,30px)/1.1 var(--n);color:var(--gold)}
-.nums span{font-size:12px;color:var(--mut);font-weight:700}
+.nums span{font-size:13px;color:var(--mut);font-weight:700}
 .spin{position:absolute;right:8px;top:8px;width:64px;height:78px;--spd:5s}
 .spin svg{width:100%;height:100%;overflow:visible;animation:wob 2.4s ease-in-out infinite}
 .spin .ring{stroke-dasharray:14 9;animation:dash var(--spd) linear infinite}
@@ -34,7 +34,7 @@ body.home{height:100dvh;overflow:hidden;display:flex;flex-direction:column}
 .spin.boost{--spd:.7s}
 .daily{background:var(--bg2);border:2px solid var(--line);border-radius:20px;padding:10px 12px;display:flex;flex-direction:column;min-height:0}
 .daily .hd{display:flex;align-items:center;gap:8px;margin-bottom:4px}
-.daily .hd b{font-size:15px;color:var(--gold)}.daily .hd small{color:var(--mut);font-size:12px}
+.daily .hd b{font-size:15px;color:var(--gold)}.daily .hd small{color:var(--mut);font-size:13px}
 .daily .hd button{margin-left:auto;background:none;border:0;color:var(--cy);font:700 13px var(--f);cursor:pointer;padding:4px}
 .q-text{font-size:clamp(20px,5.4vw,26px);font-weight:900;line-height:1.35;margin:2px 0 8px}
 .opts{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
@@ -48,10 +48,10 @@ body.home{height:100dvh;overflow:hidden;display:flex;flex-direction:column}
 .dock .btn{font-size:clamp(17px,4.6vw,21px);padding:11px 12px}
 .map{display:grid;grid-template-columns:repeat(4,1fr);gap:7px}
 .map a{background:var(--bg2);border:2px solid var(--line);border-left:6px solid var(--c,var(--gold));border-radius:12px;text-decoration:none;color:var(--ink);padding:5px 7px;font-weight:900;font-size:13px;line-height:1.25;display:flex;flex-direction:column;justify-content:center;min-height:50px}
-.map a small{font-weight:700;font-size:11px;color:var(--mut)}
+.map a small{font-weight:700;font-size:13px;color:var(--mut)}
 @media(min-width:900px){
  .home main{grid-template-columns:1.15fr 1fr;grid-template-rows:1fr auto;align-content:center;gap:14px;padding-top:18px}
- .hero{grid-row:1;padding:30px 30px}.hero h1{font-size:46px;max-width:calc(100% - 140px)}.hero .lead{font-size:18px}
+ .hero{grid-row:1;padding:30px 30px}.hero h1{font-size:clamp(32px,3.1vw,46px);max-width:calc(100% - 130px);white-space:nowrap}.hero .lead{font-size:18px}
  .spin{width:120px;height:146px;right:24px;top:24px}.nums b{font-size:38px}.nums span{font-size:14px}
  .daily{grid-row:1;padding:20px;justify-content:center}.q-text{font-size:34px}.opts button{font-size:30px;padding:14px}.fb{font-size:16px}
  .dock{grid-column:1/-1;grid-template-columns:1fr 2fr}.map{grid-column:1/-1}.map a{font-size:16px;min-height:64px}.map a small{font-size:13px}
@@ -71,7 +71,7 @@ body.home{height:100dvh;overflow:hidden;display:flex;flex-direction:column}
 .rail .nm{font-weight:900;font-size:13px;color:var(--ink)}
 .rail li.on .nm{color:var(--gold)}
 .rail .sub{display:flex;flex-direction:column;align-items:center;gap:2px;margin:0;padding:0;list-style:none}
-.rail .sub button{font:700 11px/1.3 var(--f);color:var(--mut);background:none;border:0;padding:1px 4px;cursor:pointer;border-radius:6px}
+.rail .sub button{font:700 13px/1.3 var(--f);color:var(--mut);background:none;border:0;padding:1px 4px;cursor:pointer;border-radius:6px}
 .rail li.on .sub button{color:var(--ink)}
 .rail .sub button.cur{background:var(--red);color:#fff}
 .stage{max-width:760px;margin:0 auto;padding:8px max(14px,env(safe-area-inset-left)) 40px}
@@ -89,7 +89,7 @@ body.home{height:100dvh;overflow:hidden;display:flex;flex-direction:column}
 .cd .b{display:none;padding:0 14px 14px 50px;color:var(--ink);font-size:15.5px}
 .cd.open .b{display:block;animation:rise .3s ease}
 .cd .b p{margin:0 0 8px}.cd .b small{display:block;color:var(--mut);font-size:13px;line-height:1.5}
-.src{font-size:12.5px;color:var(--mut)}.src a{color:var(--cy)}
+.src{font-size:13px;color:var(--mut)}.src a{color:var(--cy)}
 .mine{border-left:5px solid var(--red2);background:#2a1a3a;border-radius:10px;padding:8px 12px;margin:8px 0;font-size:15px}
 .mine b{color:var(--red2)}
 .go{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap}.go .btn{flex:1 1 220px}
@@ -112,7 +112,7 @@ body.home{height:100dvh;overflow:hidden;display:flex;flex-direction:column}
 .acc .in{padding:0 16px 14px}.acc .in p{margin:0 0 10px}.acc .in ul{margin:0 0 10px;padding-left:1.2em}.acc .in li{margin-bottom:5px}
 .stat{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0 10px}
 .stat div{flex:1 1 110px;background:var(--bg);border:2px solid var(--line);border-radius:12px;padding:6px 8px;text-align:center}
-.stat b{display:block;font:900 26px/1.1 var(--n);color:var(--gold)}.stat span{font-size:12.5px;color:var(--mut);line-height:1.4;display:block}
+.stat b{display:block;font:900 26px/1.1 var(--n);color:var(--gold)}.stat span{font-size:13px;color:var(--mut);line-height:1.4;display:block}
 .faq .acc>summary{font-size:16px}
 .srcs{font-size:14px;color:var(--mut);margin:16px 0}.srcs ol{padding-left:1.3em;margin:6px 0}.srcs a{color:var(--cy);word-break:break-all}
 .rel{display:grid;gap:8px;margin:14px 0}.rel a{background:var(--bg2);border:2px solid var(--line);border-radius:14px;padding:10px 14px;text-decoration:none;color:var(--ink);font-weight:900}.rel a small{display:block;font-weight:600;color:var(--mut)}
@@ -127,7 +127,7 @@ body.home{height:100dvh;overflow:hidden;display:flex;flex-direction:column}
 .pn a{flex:none;color:var(--ink);text-decoration:none;font-weight:700;font-size:13px;padding:3px 10px;border:2px solid var(--line);border-radius:999px}
 .grid2{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));margin:10px 0}
 .grid2 a{background:var(--bg2);border:2px solid var(--line);border-radius:14px;padding:10px 12px;text-decoration:none;color:var(--ink);font-weight:900}
-.grid2 a small{display:block;font-weight:600;color:var(--mut);font-size:12.5px;line-height:1.4}
+.grid2 a small{display:block;font-weight:600;color:var(--mut);font-size:13px;line-height:1.4}
 .page{max-width:700px;margin:0 auto;padding:14px max(16px,env(safe-area-inset-left)) 20px}
 .page h1{font-size:clamp(25px,6.6vw,36px);line-height:1.2;margin:4px 0 8px;font-weight:900}.page h2{font-size:21px;margin:18px 0 6px}
 .box{background:var(--bg2);border:2px solid var(--line);border-radius:14px;padding:12px 14px;margin:0 0 12px}
